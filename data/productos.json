@@ -1,21 +1,5 @@
 [
   {
-    "name": "Teclado Gamer Mecánico Ajazz AK650 Nacodexx Mini USB / RGB / Sea Salt / Inglés - Blanco / Azul (986468)",
-    "original_price": 27.75,
-    "price_with_margin": 22.679999999999996,
-    "image": "https://cdn.visaovip.com/img/prod/teclado-gamer-mecanico-ajazz-ak650-nacodexx-mini-usb-rgb-sea-salt-ingles-branco-azul-986468/56040/725984.jpg",
-    "category": "Periféricos",
-    "specs": "Teclado Gamer Mecánico Ajazz AK650 Nacodexx Mini USB / RGB / Sea Salt / Inglés - Blanco / Azul (986468)"
-  },
-  {
-    "name": "Mouse Gamer Ajazz AJ179P MC Nacodexx Wireless - Blanco (985867)",
-    "original_price": 20.0,
-    "price_with_margin": 19.08,
-    "image": "https://cdn.visaovip.com/img/prod/mouse-gamer-ajazz-aj179p-mc-nacodexx-wireless-branco-985867/56036/725896.jpg",
-    "category": "Periféricos",
-    "specs": "Mouse Gamer Ajazz AJ179P MC Nacodexx Wireless - Blanco (985867)"
-  },
-  {
     "name": "Aspiradora Tp-Link Robot Vacuum-mop Cleaner Tapo RV10 - Blanco",
     "original_price": 100.0,
     "price_with_margin": 114.0,
@@ -94,6 +78,22 @@
     "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l390-yoga-intel-core-i5-8365u-tela-touch-full-hd-133-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62653/753768.jpg",
     "category": "Almacenamiento",
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook Lenovo ThinkPad L390 Yoga Intel Core i5 8265U Pantalla Touch Full HD 13.3\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
+    "original_price": 219.0,
+    "price_with_margin": 247.2,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l390-yoga-intel-core-i5-8265u-tela-touch-full-hd-133-8gb-de-ram-256gb-ssd-cinza-ingles-recondicionado/62652/753788.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook Dell Inspiron 14 7425 2-in-1 AMD Ryzen 5 5625U Pantalla Touch Full HD+ 14\" / 8GB de RAM / 256GB - Gris (Inglés) (Reacondicionado)",
+    "original_price": 292.0,
+    "price_with_margin": 327.59999999999997,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-dell-inspiron-14-7425-2-in-1-amd-ryzen-5-5625u-tela-touch-full-hd-14-8gb-de-ram-256gb-cinza-ingles-recondicionado/62651/753824.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB - Gris (Inglés) (Reacondicionado)"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
