@@ -1,13 +1,5 @@
 [
   {
-    "name": "Aspiradora Tp-Link Robot Vacuum-mop Cleaner Tapo RV10 - Blanco",
-    "original_price": 100.0,
-    "price_with_margin": 114.0,
-    "image": "https://cdn.visaovip.com/img/prod/aspirador-tp-link-robot-vacuum-mop-cleaner-tapo-rv10-branco/43426/612505.jpg",
-    "category": "Otros",
-    "specs": "Aspiradora Tp-Link Robot Vacuum-mop Cleaner Tapo RV10 - Blanco"
-  },
-  {
     "name": "Teclado Gamer Razer Tartarus V2 Chroma RGB / USB - Negro",
     "original_price": 78.8,
     "price_with_margin": 77.88000000000001,
@@ -64,14 +56,6 @@
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
   },
   {
-    "name": "Notebook Lenovo ThinkPad L390 Yoga Intel Core i5 8250U Pantalla Touch Full HD 13.3\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
-    "original_price": 219.0,
-    "price_with_margin": 247.2,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l390-yoga-intel-core-i5-8250u-tela-touch-full-hd-133-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62654/753763.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook Lenovo ThinkPad L390 Yoga Intel Core i5 8365U Pantalla Touch Full HD 13.3\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
     "original_price": 219.0,
     "price_with_margin": 247.2,
@@ -94,6 +78,22 @@
     "image": "https://cdn.visaovip.com/img/prod/notebook-dell-inspiron-14-7425-2-in-1-amd-ryzen-5-5625u-tela-touch-full-hd-14-8gb-de-ram-256gb-cinza-ingles-recondicionado/62651/753824.jpg",
     "category": "Almacenamiento",
     "specs": "8GB de RAM / 256GB - Gris (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook HP EliteBook 850 G6 Intel Core i5 8265U Pantalla Full HD 15.6\" / 8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)",
+    "original_price": 259.0,
+    "price_with_margin": 292.8,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-hp-elitebook-850-g6-intel-core-i5-8265u-tela-full-hd-156-8gb-de-ram-256gb-ssd-prata-ingles-recondicionado/62650/753852.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook Lenovo ThinkPad X1 Carbon Gen 4 Intel Core i5 6300U Pantalla Full HD 14\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
+    "original_price": 185.0,
+    "price_with_margin": 204.0,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-x1-carbon-gen-4-intel-core-i5-6300u-tela-full-hd-14-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62649/753856.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
