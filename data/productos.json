@@ -1,13 +1,5 @@
 [
   {
-    "name": "Teclado Gamer Razer Tartarus V2 Chroma RGB / USB - Negro",
-    "original_price": 78.8,
-    "price_with_margin": 77.88000000000001,
-    "image": "https://cdn.visaovip.com/img/prod/teclado-gamer-razer-tartarus-v2-chroma-rgb-usb-preto/19139/750839.jpg",
-    "category": "Periféricos",
-    "specs": "Teclado Gamer Razer Tartarus V2 Chroma RGB / USB - Negro"
-  },
-  {
     "name": "Notebook Dell Latitude 5530 Intel Core i7 1270P Pantalla Full HD 15.6\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
     "original_price": 399.0,
     "price_with_margin": 451.2,
@@ -94,6 +86,14 @@
     "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-x1-carbon-gen-4-intel-core-i5-6300u-tela-full-hd-14-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62649/753856.jpg",
     "category": "Almacenamiento",
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook HP Zbook Firefly 14 G8 Intel Core i5 1135G7 Pantalla Full HD 14\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
+    "original_price": 335.0,
+    "price_with_margin": 379.2,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-hp-zbook-firefly-14-g8-intel-core-i5-1135g7-tela-full-hd-14-8gb-de-ram-256gb-ssd-cinza-ingles-recondicionado/62648/753706.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
