@@ -56,14 +56,6 @@
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
   },
   {
-    "name": "Notebook Lenovo ThinkPad L390 Yoga Intel Core i5 8265U Pantalla Touch Full HD 13.3\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
-    "original_price": 219.0,
-    "price_with_margin": 247.2,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l390-yoga-intel-core-i5-8265u-tela-touch-full-hd-133-8gb-de-ram-256gb-ssd-cinza-ingles-recondicionado/62652/753788.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook Dell Inspiron 14 7425 2-in-1 AMD Ryzen 5 5625U Pantalla Touch Full HD+ 14\" / 8GB de RAM / 256GB - Gris (Inglés) (Reacondicionado)",
     "original_price": 292.0,
     "price_with_margin": 327.59999999999997,
@@ -94,6 +86,14 @@
     "image": "https://cdn.visaovip.com/img/prod/notebook-hp-zbook-firefly-14-g8-intel-core-i5-1135g7-tela-full-hd-14-8gb-de-ram-256gb-ssd-cinza-ingles-recondicionado/62648/753706.jpg",
     "category": "Almacenamiento",
     "specs": "8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook HP EliteBook 830 G5 Intel Core i7 8650U Pantalla Full HD 13.3\" / 8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)",
+    "original_price": 255.0,
+    "price_with_margin": 285.59999999999997,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-hp-elitebook-830-g5-intel-core-i7-8650u-tela-full-hd-133-8gb-de-ram-256gb-ssd-prata-ingles-recondicionado/62647/753847.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
