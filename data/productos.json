@@ -48,14 +48,6 @@
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
   },
   {
-    "name": "Notebook Lenovo ThinkPad L390 Yoga Intel Core i5 8365U Pantalla Touch Full HD 13.3\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
-    "original_price": 219.0,
-    "price_with_margin": 247.2,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l390-yoga-intel-core-i5-8365u-tela-touch-full-hd-133-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62653/753768.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook Dell Inspiron 14 7425 2-in-1 AMD Ryzen 5 5625U Pantalla Touch Full HD+ 14\" / 8GB de RAM / 256GB - Gris (Inglés) (Reacondicionado)",
     "original_price": 292.0,
     "price_with_margin": 327.59999999999997,
@@ -72,14 +64,6 @@
     "specs": "8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)"
   },
   {
-    "name": "Notebook Lenovo ThinkPad X1 Carbon Gen 4 Intel Core i5 6300U Pantalla Full HD 14\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
-    "original_price": 185.0,
-    "price_with_margin": 204.0,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-x1-carbon-gen-4-intel-core-i5-6300u-tela-full-hd-14-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62649/753856.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook HP Zbook Firefly 14 G8 Intel Core i5 1135G7 Pantalla Full HD 14\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
     "original_price": 335.0,
     "price_with_margin": 379.2,
@@ -94,6 +78,22 @@
     "image": "https://cdn.visaovip.com/img/prod/notebook-hp-elitebook-830-g5-intel-core-i7-8650u-tela-full-hd-133-8gb-de-ram-256gb-ssd-prata-ingles-recondicionado/62647/753847.jpg",
     "category": "Almacenamiento",
     "specs": "8GB de RAM / 256GB SSD - Plata (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook Lenovo ThinkPad X1 Carbon Gen 8 Intel Core i7 10610U Pantalla Touch Full HD 14\" / 16GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
+    "original_price": 409.0,
+    "price_with_margin": 459.59999999999997,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-x1-carbon-gen-8-intel-core-i7-10610u-tela-touch-full-hd-14-16gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62646/753838.jpg",
+    "category": "Almacenamiento",
+    "specs": "16GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
+  },
+  {
+    "name": "Notebook Dell Latitude 5520 Intel Core i7 1185G7 Pantalla Full HD 15.6\" / 8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)",
+    "original_price": 319.0,
+    "price_with_margin": 357.59999999999997,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-dell-latitude-5520-intel-core-i7-1185g7-tela-full-hd-156-8gb-de-ram-256gb-ssd-cinza-ingles-recondicionado/62643/753749.jpg",
+    "category": "Almacenamiento",
+    "specs": "8GB de RAM / 256GB SSD - Gris (Inglés) (Reacondicionado)"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
