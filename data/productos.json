@@ -1,13 +1,5 @@
 [
   {
-    "name": "Notebook Lenovo ThinkPad L14 Gen 1 Intel Core i5 10210U Pantalla Full HD 14\" 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
-    "original_price": 229.0,
-    "price_with_margin": 270.0,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-thinkpad-l14-gen-1-intel-core-i5-10210u-tela-full-hd-14-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62661/753711.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook Dell Latitude 5290 2-in-1 Intel Core i5 8350U Pantalla Touch Full HD 12.3\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
     "original_price": 199.0,
     "price_with_margin": 226.79999999999998,
@@ -32,28 +24,12 @@
     "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
   },
   {
-    "name": "Tarjeta Gráfica Gigabyte AORUS ARI 8GB GeForce RTX5060 GDDR7 - GV-N5060AORUS ARI-8GD",
-    "original_price": 709.0,
-    "price_with_margin": 780.0,
-    "image": "https://cdn.visaovip.com/img/prod/placa-de-video-gigabyte-aorus-ari-8gb-geforce-rtx5060-gddr7-gv-n5060aorus-ari-8gd/62162/751208.jpg",
-    "category": "Otros",
-    "specs": "8GB GeForce RTX5060 GDDR7 - GV-N5060AORUS ARI-8GD"
-  },
-  {
     "name": "Notebook Gamer MSI Cyborg A15 AI B2HWEKG-252US AMD Ryzen 7 260 Pantalla Full HD 15.6\" / 16GB de RAM / 512GB SSD / Win11Home / GeForce RTX5050 8GB - Translucent Negro (9S7-15QL42-252)",
     "original_price": 1099.0,
     "price_with_margin": 1260.0,
     "image": "https://cdn.visaovip.com/img/prod/notebook-gamer-msi-cyborg-a15-ai-b2hwekg-252us-amd-ryzen-7-260-tela-full-hd-156-16gb-de-ram-512gb-ssd-win11home-geforce-rtx5050-8gb-translucent-preto-9s7-15ql42-252/62161/751579.jpg",
     "category": "Almacenamiento",
     "specs": "16GB de RAM / 512GB SSD / Win11Home / GeForce RTX5050 8GB - Translucent Negro (9S7-15QL42-252)"
-  },
-  {
-    "name": "Mini PC Macrovip nanoBOX C1 MV-MPC1CN95 Intel N95 de 1.7GHz / 8GB de RAM / 256GB SSD - Negro",
-    "original_price": 294.0,
-    "price_with_margin": 275.88,
-    "image": "https://cdn.visaovip.com/img/prod/mini-pc-macrovip-nanobox-c1-mv-mpc1cn95-intel-n95-de-17ghz-8gb-de-ram-256gb-ssd-preto/62136/751712.jpg",
-    "category": "Almacenamiento",
-    "specs": "GHz / 8GB de RAM / 256GB SSD - Negro"
   },
   {
     "name": "Notebook ASUS Vivobook F1605VAP-ES97 Intel Core 9 270H Pantalla OLED WUXGA 16.0\" / 24GB de RAM / 1TB SSD / Win11Home - Indie Negro (Inglés)",
@@ -80,20 +56,44 @@
     "specs": "Cámara de Vigilancia Imilab SC330-D Dual Smart Indoor / Wi-Fi 6 / 3K / MicroSD - Blanco"
   },
   {
-    "name": "Cámara de Vigilancia Xiaomi Smart C701 Pro MJSXJ31CM Indoor / Wi-Fi / 4K / MicroSD - Blanco",
-    "original_price": 93.0,
-    "price_with_margin": 95.88000000000001,
-    "image": "https://cdn.visaovip.com/img/prod/camera-de-seguranca-xiaomi-smart-c701-pro-mjsxj31cm-indoor-wi-fi-4k-microsd-branco/61812/750237.jpg",
-    "category": "Otros",
-    "specs": "Cámara de Vigilancia Xiaomi Smart C701 Pro MJSXJ31CM Indoor / Wi-Fi / 4K / MicroSD - Blanco"
-  },
-  {
     "name": "Notebook Dell Chromebook 2-in-1 Intel Celeron N4020 Pantalla Touch HD 11.6\" / 4GB de RAM / 32GB eMMC - Negro (Inglés) (Recondicionado)",
     "original_price": 80.0,
     "price_with_margin": 83.88000000000001,
     "image": "https://cdn.visaovip.com/img/prod/notebook-dell-chromebook-2-in-1-intel-celeron-n4020-tela-touch-hd-116-4gb-de-ram-32gb-emmc-preto-ingles-reacondicionado/61643/749796.jpg",
     "category": "Almacenamiento",
     "specs": "4GB de RAM / 32GB eMMC - Negro (Inglés) (Recondicionado)"
+  },
+  {
+    "name": "Notebook HP Elitebook 6 G1A 16 AMD Ryzen 7 250 PRO Pantalla WUXGA 16\" / 16GB de RAM / 512GB SSD / Win11Pro - Plata (Inglés)",
+    "original_price": 1089.0,
+    "price_with_margin": 1222.8,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-hp-elitebook-6-g1a-16-amd-ryzen-7-pro-250-tela-wuxga-16-16gb-de-ram-512gb-ssd-win11pro-prata-ingles/61596/750088.jpg",
+    "category": "Almacenamiento",
+    "specs": "16GB de RAM / 512GB SSD / Win11Pro - Plata (Inglés)"
+  },
+  {
+    "name": "Notebook Lenovo IdeaPad Slim 5 16IRH10R Intel Core 7 240H Pantalla Touch WUXGA 16.0\" / 16GB de RAM / 512GB SSD / Win11Home - Luna Gris (83J1002SUS) (Inglés)",
+    "original_price": 809.0,
+    "price_with_margin": 910.8,
+    "image": "https://cdn.visaovip.com/img/prod/notebook-lenovo-ideapad-slim-5-16irh10r-intel-core-7-240h-tela-touch-wuxga-160-16gb-de-ram-512gb-ssd-win11home-luna-cinza-83j1002sus-ingles/61594/750070.jpg",
+    "category": "Almacenamiento",
+    "specs": "16GB de RAM / 512GB SSD / Win11Home - Luna Gris (83J1002SUS) (Inglés)"
+  },
+  {
+    "name": "Monitor Samsung ViewFinity S7 LS32H704EAN 32\" LED VA UHD 4K 60Hz / 5Ms - Negro",
+    "original_price": 259.0,
+    "price_with_margin": 298.8,
+    "image": "https://cdn.visaovip.com/img/prod/monitor-samsung-viewfinity-s7-ls32h704ean-32-led-va-uhd-4k-60hz-5ms-preto/61581/749744.jpg",
+    "category": "Periféricos",
+    "specs": "Monitor Samsung ViewFinity S7 LS32H704EAN 32\" LED VA UHD 4K 60Hz / 5Ms - Negro"
+  },
+  {
+    "name": "Placa Madre ASUS Prime B840M-K Socket AM5 / DDR5",
+    "original_price": 105.0,
+    "price_with_margin": 113.88000000000001,
+    "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b840m-k-socket-am5-ddr5/61244/748165.jpg",
+    "category": "Componentes",
+    "specs": "DDR5"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
