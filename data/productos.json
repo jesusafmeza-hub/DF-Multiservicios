@@ -56,14 +56,6 @@
     "specs": "Cámara de Vigilancia Imilab SC330-D Dual Smart Indoor / Wi-Fi 6 / 3K / MicroSD - Blanco"
   },
   {
-    "name": "Notebook Dell Chromebook 2-in-1 Intel Celeron N4020 Pantalla Touch HD 11.6\" / 4GB de RAM / 32GB eMMC - Negro (Inglés) (Recondicionado)",
-    "original_price": 80.0,
-    "price_with_margin": 83.88000000000001,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-dell-chromebook-2-in-1-intel-celeron-n4020-tela-touch-hd-116-4gb-de-ram-32gb-emmc-preto-ingles-reacondicionado/61643/749796.jpg",
-    "category": "Almacenamiento",
-    "specs": "4GB de RAM / 32GB eMMC - Negro (Inglés) (Recondicionado)"
-  },
-  {
     "name": "Notebook HP Elitebook 6 G1A 16 AMD Ryzen 7 250 PRO Pantalla WUXGA 16\" / 16GB de RAM / 512GB SSD / Win11Pro - Plata (Inglés)",
     "original_price": 1089.0,
     "price_with_margin": 1222.8,
@@ -92,6 +84,14 @@
     "original_price": 105.0,
     "price_with_margin": 113.88000000000001,
     "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b840m-k-socket-am5-ddr5/61244/748165.jpg",
+    "category": "Componentes",
+    "specs": "DDR5"
+  },
+  {
+    "name": "Placa Madre ASUS Prime B760M-A II Socket LGA 1700 / DDR5",
+    "original_price": 145.0,
+    "price_with_margin": 163.2,
+    "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b760m-a-ii-socket-lga-1700-ddr5/61234/748288.jpg",
     "category": "Componentes",
     "specs": "DDR5"
   },
