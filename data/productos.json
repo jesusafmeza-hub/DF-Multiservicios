@@ -1,13 +1,5 @@
 [
   {
-    "name": "Notebook Dell Latitude 5290 2-in-1 Intel Core i5 8350U Pantalla Touch Full HD 12.3\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
-    "original_price": 199.0,
-    "price_with_margin": 226.79999999999998,
-    "image": "https://cdn.visaovip.com/img/prod/notebook-dell-latitude-5290-2-in-1-intel-core-i5-8350u-tela-touch-full-hd-123-8gb-de-ram-256gb-ssd-preto-ingles-recondicionado/62640/753778.jpg",
-    "category": "Almacenamiento",
-    "specs": "8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)"
-  },
-  {
     "name": "Notebook Lenovo ThinkPad Yoga 260 Intel Core i5 6300U Pantalla Full HD 12.5\" / 8GB de RAM / 256GB SSD - Negro (Inglés) (Reacondicionado)",
     "original_price": 185.0,
     "price_with_margin": 203.88,
@@ -94,6 +86,14 @@
     "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b760m-a-ii-socket-lga-1700-ddr5/61234/748288.jpg",
     "category": "Componentes",
     "specs": "DDR5"
+  },
+  {
+    "name": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado",
+    "original_price": 55.0,
+    "price_with_margin": 47.879999999999995,
+    "image": "https://cdn.visaovip.com/img/prod/fone-de-ouvido-realme-rma2503-buds-air8-bluetooth-dourado/60993/746648.jpg",
+    "category": "Auriculares",
+    "specs": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
