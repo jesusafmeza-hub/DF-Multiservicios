@@ -40,6 +40,30 @@
     "specs": "Cámara de Vigilancia Imilab SC330-D Dual Smart Indoor / Wi-Fi 6 / 3K / MicroSD - Blanco"
   },
   {
+    "name": "Cámara de Vigilancia Imilab SC230 Smart Indoor / Wi-Fi / 2.5K / MicroSD - Blanco",
+    "original_price": 21.0,
+    "price_with_margin": 21.479999999999997,
+    "image": "https://cdn.visaovip.com/img/prod/camera-de-seguranca-imilab-sc230-smart-indoor-wi-fi-25k-microsd-branco/61814/750327.jpg",
+    "category": "Otros",
+    "specs": "Cámara de Vigilancia Imilab SC230 Smart Indoor / Wi-Fi / 2.5K / MicroSD - Blanco"
+  },
+  {
+    "name": "Tablet Blackview Zeno 5 3GB de RAM / 128GB / Pantalla 11\" / nanoSIM - Space Gris + Pencil / Capa / Mouse / Teclado",
+    "original_price": 159.0,
+    "price_with_margin": 174.0,
+    "image": "https://cdn.visaovip.com/img/prod/tablet-blackview-zeno-5-3gb-de-ram-128gb-tela-11-nanosim-space-cinza-pencil-capa-mouse-teclado/61738/749951.jpg",
+    "category": "Almacenamiento",
+    "specs": "3GB de RAM / 128GB / Pantalla 11\" / nanoSIM - Space Gris + Pencil / Capa / Mouse / Teclado"
+  },
+  {
+    "name": "Tablet Blackview Zeno 5 3GB de RAM / 128GB / Pantalla 11\" / nanoSIM - Ocean Azul + Pencil / Capa / Mouse / Teclado",
+    "original_price": 159.0,
+    "price_with_margin": 174.0,
+    "image": "https://cdn.visaovip.com/img/prod/tablet-blackview-zeno-5-3gb-de-ram-128gb-tela-11-nanosim-ocean-azul-pencil-capa-mouse-teclado/61737/749946.jpg",
+    "category": "Almacenamiento",
+    "specs": "3GB de RAM / 128GB / Pantalla 11\" / nanoSIM - Ocean Azul + Pencil / Capa / Mouse / Teclado"
+  },
+  {
     "name": "Reloj Inteligente Garmin Venu 4 / 41mm - Plata / Morado (010-03013-01)",
     "original_price": 435.0,
     "price_with_margin": 514.8,
@@ -70,30 +94,6 @@
     "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b760m-a-ii-socket-lga-1700-ddr5/61234/748288.jpg",
     "category": "Componentes",
     "specs": "DDR5"
-  },
-  {
-    "name": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado",
-    "original_price": 55.0,
-    "price_with_margin": 47.879999999999995,
-    "image": "https://cdn.visaovip.com/img/prod/fone-de-ouvido-realme-rma2503-buds-air8-bluetooth-dourado/60993/746648.jpg",
-    "category": "Auriculares",
-    "specs": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado"
-  },
-  {
-    "name": "Cámara de Vigilancia IP Hikvision IDS-2CD7A46G2-IZHS Deepin View Bullet Outdoor / 4MP / 2.8-12MM - Blanco",
-    "original_price": 693.0,
-    "price_with_margin": 694.8,
-    "image": "https://cdn.visaovip.com/img/prod/camera-de-seguranca-ip-hikvision-ids-2cd7a46g2-izhs-deepin-view-bullet-outdoor-4mp-28-12mm-branco/60675/745325.jpg",
-    "category": "Otros",
-    "specs": "Cámara de Vigilancia IP Hikvision IDS-2CD7A46G2-IZHS Deepin View Bullet Outdoor / 4MP / 2.8-12MM - Blanco"
-  },
-  {
-    "name": "Cooler para Procesador Macrovip MV-CPC2R RGB PWM Top Flow 120MM",
-    "original_price": 6.75,
-    "price_with_margin": 7.188,
-    "image": "https://cdn.visaovip.com/img/prod/cooler-para-processador-macrovip-mv-cpc2r-rgb-pwm-top-flow-120mm/60640/745018.jpg",
-    "category": "Componentes",
-    "specs": "Cooler para Procesador Macrovip MV-CPC2R RGB PWM Top Flow 120MM"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
