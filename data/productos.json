@@ -80,20 +80,20 @@
     "specs": "16GB de RAM / 512GB SSD / Win11Pro - Plata (Inglés)"
   },
   {
-    "name": "Monitor Samsung ViewFinity S7 LS32H704EAN 32\" LED VA UHD 4K 60Hz / 5Ms - Negro",
-    "original_price": 259.0,
-    "price_with_margin": 298.8,
-    "image": "https://cdn.visaovip.com/img/prod/monitor-samsung-viewfinity-s7-ls32h704ean-32-led-va-uhd-4k-60hz-5ms-preto/61581/749744.jpg",
-    "category": "Periféricos",
-    "specs": "Monitor Samsung ViewFinity S7 LS32H704EAN 32\" LED VA UHD 4K 60Hz / 5Ms - Negro"
-  },
-  {
     "name": "Placa Madre ASUS Prime B760M-A II Socket LGA 1700 / DDR5",
     "original_price": 145.0,
     "price_with_margin": 163.2,
     "image": "https://cdn.visaovip.com/img/prod/placa-mae-asus-prime-b760m-a-ii-socket-lga-1700-ddr5/61234/748288.jpg",
     "category": "Componentes",
     "specs": "DDR5"
+  },
+  {
+    "name": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado",
+    "original_price": 55.0,
+    "price_with_margin": 47.879999999999995,
+    "image": "https://cdn.visaovip.com/img/prod/fone-de-ouvido-realme-rma2503-buds-air8-bluetooth-dourado/60993/746648.jpg",
+    "category": "Auriculares",
+    "specs": "Auricular Realme RMA2503 Buds Air8 / Bluetooth - Dorado"
   },
   {
     "name": "Celular Xiaomi Redmi 15C 4Gb De Ram 128Gb Pantalla 6 9 Dual Sim Lte Moonlight Azul Global",
